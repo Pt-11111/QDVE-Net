@@ -1,0 +1,67 @@
+{
+  "timezone": "Asia/Shanghai",
+  "grid_seconds": 30,
+  "short_gap_minutes": 15,
+  "reference_minutes": 3,
+  "min_hour_coverage": 0.5,
+  "min_calibration_hours": 72,
+  "min_calibration_dates": 7,
+  "ranges": {
+    "air_temp": [
+      -30,
+      60,
+      5
+    ],
+    "humidity": [
+      0,
+      100,
+      15
+    ],
+    "co2": [
+      200,
+      3000,
+      300
+    ],
+    "illuminance": [
+      0,
+      200000,
+      null
+    ],
+    "soil_temp": [
+      -20,
+      50,
+      3
+    ]
+  },
+  "faults": [
+    {
+      "greenhouse": "GH1",
+      "point": 1,
+      "variable": "soil_temp",
+      "start": "2024-06-14 18:55:20",
+      "end": null,
+      "start_inclusive": false,
+      "knowledge": "retrospective_manual_fault_ledger"
+    },
+    {
+      "greenhouse": "GH2",
+      "point": 1,
+      "variable": "soil_temp",
+      "start": "2025-04-17 08:17:33",
+      "end": "2025-04-27 11:12:21",
+      "start_inclusive": true,
+      "knowledge": "retrospective_manual_fault_ledger"
+    }
+  ],
+  "gdd_base": 10,
+  "rolling_days": [
+    1,
+    3,
+    5,
+    7,
+    15,
+    30
+  ],
+  "latitude": 36.8592,
+  "longitude": 120.5269
+}
