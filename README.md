@@ -23,7 +23,7 @@ This repository contains selected core implementations from the paper **QDVE-Net
 | [`dataset/example/`](dataset/example/) | One image pair with the corresponding environmental history and reference stage. |
 | [`dataset/README.md`](dataset/README.md) | Sample fields, split definitions and the input format for sensor records. |
 | [`docs/media/`](docs/media/) | Time-lapse recordings from the upper and lower front cameras in GH1. |
-| [`index.html`](index.html) | Interactive shelter layout, equipment positions and field photographs. |
+| [`index.html`](https://pt-11111.github.io/QDVE-Net/) | Interactive shelter layout, equipment positions and field photographs. |
 | [`docs/shelter/`](docs/shelter/) | Diagrams and photographs of the observation system. |
 | [`tests/test_core.py`](tests/test_core.py) | Tests for the core methods, the paired example and the split files. |
 | [`requirements.txt`](requirements.txt) | Direct Python dependencies. |
@@ -36,11 +36,11 @@ This repository contains selected core implementations from the paper **QDVE-Net
 
 ## Vineyard observation system
 
-After extracting the repository, open [index.html](index.html) in a browser to rotate the two-shelter layout, inspect camera and sensor positions, and view photographs of the installation.
+The [interactive vineyard layout](https://pt-11111.github.io/QDVE-Net/) shows the two rain shelters, the positions of the cameras and sensors, and photographs of the installation.
 
 | Overall deployment | Within-shelter installation |
 |:---:|:---:|
-| [![Overall deployment](docs/shelter/deployment.jpg)](index.html) | [![Within-shelter installation](docs/shelter/installation.jpg)](index.html?view=installation) |
+| [![Overall deployment](docs/shelter/deployment.jpg)](https://pt-11111.github.io/QDVE-Net/) | [![Within-shelter installation](docs/shelter/installation.jpg)](https://pt-11111.github.io/QDVE-Net/) |
 
 ## Integration and environment
 
@@ -53,7 +53,7 @@ python code/example.py --forward
 python -m unittest discover -s tests -v
 ```
 
-The [paired example](dataset/README.md) comes from the R0 training set. It combines the upper right and lower front images from one acquisition batch with environmental observations through the last completed hour. Its reference stage is berry enlargement. The optional `--forward` check uses randomly initialized weights. Trained weights are not included.
+The optional `--forward` flag runs a forward pass with randomly initialized weights.
 
 ## Dataset splits
 
@@ -70,6 +70,14 @@ Each protocol partitions the same 16,126 image pairs. R0–R2 separate records b
 | [2025 → 2024](dataset/splits/LOYO_2025_to_2024/) | 3,359 | 991 | 7,050 | 3,312 | 1,414 |
 
 The files `train.txt`, `val.txt` and `test.txt` contain one sample ID per line. Records in `purged.txt` are excluded from training, validation and testing. Cross-year evaluation covers the five stages observed in both years. The remaining target-year records are listed in `test_unseen.txt`.
+
+## Paired example
+
+This [example from the R0 training set](dataset/README.md) pairs the upper right and lower front views from the same acquisition batch in GH1. The reference stage is **berry enlargement**. For the decision at 09:09:39 on 25 June 2024 (UTC+8), the [environmental history](dataset/example/observation.json) includes observations through the last complete hour, which ended at 09:00.
+
+| GH1 · Upper right view | GH1 · Lower front view |
+|:---:|:---:|
+| ![GH1 · Upper right view](dataset/example/upper.png) | ![GH1 · Lower front view](dataset/example/lower.png) |
 
 ## Data availability
 
