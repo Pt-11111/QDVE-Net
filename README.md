@@ -22,17 +22,11 @@ This repository contains selected core implementations from the paper **QDVE-Net
 | [`dataset/splits/`](dataset/splits/) | Sample lists for three internal, two cross-shelter and two cross-year splits. |
 | [`dataset/example/`](dataset/example/) | One image pair with the corresponding environmental history and reference stage. |
 | [`dataset/README.md`](dataset/README.md) | Sample fields, split definitions and the input format for sensor records. |
-| [`docs/media/`](docs/media/) | Time-lapse recordings from the upper and lower front cameras in GH1. |
+| [`docs/media/`](docs/media/) | GH1 time-lapse views with synchronized plots of five environmental variables. |
 | [`index.html`](https://pt-11111.github.io/QDVE-Net/) | Interactive shelter layout, equipment positions and field photographs. |
 | [`docs/shelter/`](docs/shelter/) | Diagrams and photographs of the observation system. |
 | [`tests/test_core.py`](tests/test_core.py) | Tests for the core methods, the paired example and the split files. |
 | [`requirements.txt`](requirements.txt) | Direct Python dependencies. |
-
-## Time-lapse examples
-
-| GH1 · Upper front view | GH1 · Lower front view |
-|:---:|:---:|
-| ![GH1 · Upper front view](docs/media/gh1-upper.gif) | ![GH1 · Lower front view](docs/media/gh1-lower.gif) |
 
 ## Vineyard observation system
 
@@ -41,6 +35,14 @@ The [interactive vineyard layout](https://pt-11111.github.io/QDVE-Net/) shows th
 | Overall deployment | Within-shelter installation |
 |:---:|:---:|
 | [![Overall deployment](docs/shelter/deployment.jpg)](https://pt-11111.github.io/QDVE-Net/) | [![Within-shelter installation](docs/shelter/installation.jpg)](https://pt-11111.github.io/QDVE-Net/) |
+
+## Time-lapse examples
+
+Each view follows its own capture times. The values at the tips of the colored curves are the means for the last complete hour before each image. Gray lines show later observations. A dash marks a missing hourly mean.
+
+![GH1 · Upper front view with air temperature, relative humidity, CO₂, illuminance and soil temperature](docs/media/gh1-upper.gif)
+
+![GH1 · Lower front view with air temperature, relative humidity, CO₂, illuminance and soil temperature](docs/media/gh1-lower.gif)
 
 ## Integration and environment
 
