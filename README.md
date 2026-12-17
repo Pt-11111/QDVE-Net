@@ -61,7 +61,7 @@ The optional `--forward` flag runs a forward pass with randomly initialized weig
 
 Each protocol partitions the same 16,126 image pairs. R0–R2 separate records by calendar date. The arrows indicate the direction of transfer between shelters or years.
 
-| Protocol | Training | Validation | Test | Purged | Other target stages |
+| Protocol | Training | Validation | Test | Purged | Samples from unseen stages |
 |---|---:|---:|---:|---:|---:|
 | [R0](dataset/splits/R0/) | 9,609 | 2,493 | 2,136 | 1,888 | 0 |
 | [R1](dataset/splits/R1/) | 9,586 | 2,221 | 2,404 | 1,915 | 0 |
